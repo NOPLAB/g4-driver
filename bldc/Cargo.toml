@@ -18,7 +18,7 @@ state-machine = []
 libm = "0.2"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 
 [lints.rust]
 missing_docs = "deny"
